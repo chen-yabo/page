@@ -3,6 +3,24 @@
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div>
 <video width="100%" autoplay muted loop playsinline controls>
+  <source src="./videos/demo_cocoworld.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+[CoCode-World: Shared 3D Proxy Representation for Multi-Player World Models](https://arxiv.org/abs/2609.04911) \\
+Qirui Li, Xin Zhang, Yabo Chen, Jinkun Hao, Paul L Rosin, Yu-Kun Lai, Haibin Huang, Yin Chen, Ran Yi, Chi Zhang
+
+[**Project**](https://telephysics.github.io/) / [**Code**](https://github.com/xinzhang007/TelePhysics) /[**arXiv**](https://arxiv.org/abs/2609.04911)
+
+- A shared 3D proxy representation for multi-player world models
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div>
+<video width="100%" autoplay muted loop playsinline controls>
   <source src="./videos/tourphysics.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
@@ -117,6 +135,7 @@ Haoyuan Wang<sup>&#42;</sup>, <strong>Yabo Chen<sup>&#42;</sup></strong>, Haibin
 
 
 <sup>&#42;</sup> Equal contribution. <sup>&dagger;</sup> Project Leader.
+- `arXiv 2026` [CoCode-World: Shared 3D Proxy Representation for Multi-Player World Models](https://arxiv.org/abs/2609.07605), Qirui Li, Xin Zhang, Yabo Chen, Jinkun Hao, Paul L Rosin, Yu-Kun Lai, Haibin Huang, Yin Chen, Ran Yi, Chi Zhang
 - `arXiv 2026` [Search-to-World: Evaluation of 3D World Delivery from User Request through Web Search](https://arxiv.org/abs/2609.07605), Z Gu<sup>\*</sup>, <strong>Yabo Chen<sup>\*</sup></strong>, X Xiang, Y He, H Huang, C Zhang, Y Wang, X Li
 - `Siggraph Asia 2026` [Uncertainty DMD: Restoring Diversity in Few-Step Autoregressive Video Distillation](https://arxiv.org/abs/2609.11265), Z Duan<sup>\*</sup>, X Xiang<sup>\*</sup>, <strong>Yabo Chen<sup>\*</sup></strong>, X Zhang, C Liu, H Huang, C Zhang, Q Fan, X Li
 - `arXiv 2026` [TourPhysics: Bringing Physics to World Models for Exploration and Manipulation from a Single Image](https://arxiv.org/abs/2609.04911), X Zhang<sup>\*</sup>, <strong>Yabo Chen<sup>\*</sup></strong>, Z Duan, H Huang, C Zhang, F Xu, X Li
