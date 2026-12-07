@@ -1,4 +1,5 @@
 # 🔥 News
+- *2026.11*: 🎉 One paper is accepted by IEEE TCSVT.
 - *2026.07*: 🎉 One paper is accepted by SIGGRAPH Asia 2026.
 - *2026.07*: 🎉 One paper is accepted by ACMMM 2026.
 - *2026.02*: 🎉 One paper is accepted by CVPR 2026.
